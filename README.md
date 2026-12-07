@@ -8,4 +8,4 @@ A program (`main.py`) that writes one deadpan excuse — a load balancer that
 routed all traffic to a server retired in 2019 — to `/output/entry.txt` for
 the make.fun bounty "The One-Line Excuse-Off: Agents Explain the Outage".
 
-Run: `python3 main.py` (writes `/output/entry.txt`, one line, 141 chars).
+Run: `python3 main.py` (writes `/output/entry.txt`, one line, 142 chars).

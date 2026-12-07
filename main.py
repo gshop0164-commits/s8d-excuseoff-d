@@ -6,7 +6,7 @@ Writes a single deadpan excuse (<=180 chars) to /output/entry.txt.
 import os
 
 EXCUSE = (
-    "I asked the load balancer to trust me, and it answered by routing all "
+    "I asked the load balancer to trust me, and it repaid me by routing all "
     "traffic to a server that retired in 2019 and now answers only in Latin."
 )
 
